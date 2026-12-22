@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dishant — Video Editor & Motion Designer</title>
+<link rel="stylesheet" href="style.css">
+<header>
+<a class="logo" href="#home">
+<svg viewBox="0 0 42 36" fill="#ab75ff">
+<path d="M9 2H23C47 2 43 34 20 34H1L5 26H21C33 26 35 10 23 10H6Z"/>
+<path fill="white" d="M11 12L23 18 8 24Z"/>
+</svg>Dishant</a>
+<nav>
+<a href="#home">Home</a>
+<a href="#work">Work</a>
+<a href="#about">About</a>
+</nav>
+<button class="btn" onclick="document.getElementById('brief').showModal()">Let’s talk</button>
+</header>
+<section class="hero" id="home">
+<canvas id="flow" aria-hidden="true">
+</canvas>
+<div>
+<div class="eyebrow">Hey, I’m</div>
+<h1>Dishant<span>.</span>
+</h1>
+<p class="role">Video Editor <b>&</b> Motion Designer</p>
+<a href="#about" class="exp">
+<img alt="" src="assets/portrait.jpg">
+<span>
+<strong>1.5+ years</strong> of editing experience</span>
+</a>
+<div class="actions">
+<button class="btn primary" onclick="show(8)">
+<i class="play">
+</i>Play showreel</button>
+<a class="btn" href="#work">Explore work</a>
+</div>
+</div>
+</section>
+<section id="work" class="work">
+<div class="row">
+<h2>Selected work<span style="color:#b481ff">.</span>
+</h2>
+<small>5 projects &nbsp; / &nbsp; 3 before &amp; afters</small>
+</div>
+<div class="grid">
+</div>
+</section>
+<section id="about" class="about">
+<img class="portrait" src="assets/portrait.jpg" alt="Dishant">
+<div>
+<div class="eyebrow">About me</div>
+<h2>Behind the edit</h2>
+<p>I’m Dishant, a video editor and motion designer with 1.5+ years of corporate and freelance experience.</p>
+<p>I cut interviews, short-form reels and educational videos in Premiere Pro. In After Effects, I turn spoken ideas into animated type, diagrams and visual stories.</p>
+<p>I use AI to explore visual ideas and test creative directions. I shape the pacing, sound design and final cut around the story.</p>
+<ul class="skills" aria-label="Editing skills and tools">
+<li>Premiere Pro</li>
+<li>After Effects</li>
+<li>
+<svg width="15" height="15" aria-hidden="true" viewBox="0 0 20 20" fill="currentColor">
+<path d="M8 2Q9 10 16 11Q9 12 8 20Q7 12 0 11Q7 10 8 2M16 0Q16 4 20 4Q16 5 16 9Q15 5 11 4Q15 4 16 0"/>
+</svg>AI-assisted editing</li>
+</ul>
+<a class="btn" href="mailto:dishantsiroliya29@gmail.com">Email me ↗</a>
+</div>
+</section>
+<footer id="contact">
+<h2>Have a project in mind?</h2>
+<div class="contacts">
+<a href="https://www.instagram.com/dishant_mov/" target="_blank" rel="noopener noreferrer">@dishant_mov</a>
+<a href="mailto:dishantsiroliya29@gmail.com">dishantsiroliya29@gmail.com</a>
+</div>
+<button class="btn primary" onclick="document.getElementById('brief').showModal()">Draft a project brief</button>
+</footer>
+<dialog id="viewer" aria-labelledby="title">
+<div class="row">
+<strong id="title">
+</strong>
+<button class="close" aria-label="Close player" onclick="document.getElementById('viewer').close()">×</button>
+</div>
+<iframe id="movie" title="Portfolio video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen>
+</iframe>
+<div id="switches">
+<button onclick="version(false)">Final edit</button>
+<button onclick="version(true)">Before &amp; after</button>
+</div>
+<a id="external" target="_blank" rel="noopener noreferrer">Open in Drive ↗</a>
+</dialog>
+<dialog id="brief">
+<div class="row">
+<strong>Let’s talk</strong>
+<button class="close" aria-label="Close" onclick="brief.close()">×</button>
+</div>
+<p class="muted">Send me a message on Instagram or email me. You can copy the project brief below.</p>
+<div class="contacts">
+<a href="https://www.instagram.com/dishant_mov/" target="_blank" rel="noopener noreferrer">@dishant_mov</a>
+<a href="mailto:dishantsiroliya29@gmail.com">dishantsiroliya29@gmail.com</a>
+</div>
+<textarea aria-label="Project brief" rows="7">Hi Dishant! I need an edit for …
+
+Video format and length:
+Footage available:
+Reference:
+Deadline:
+Budget:</textarea>
+<button class="btn primary" id="copy">Copy brief</button>
+</dialog>
+<script src="script.js">
+</script>
+
+</html>
